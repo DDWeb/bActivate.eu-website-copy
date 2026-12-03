@@ -158,7 +158,7 @@ export default function StudiesEffect() {
                         <article className={styles.articleCard}>
                             <h3 className={styles.articleTitle}>Frontiers: Streptococcus equi (peer-reviewed study)</h3>
                             <div className={styles.articleContent}>
-                                <p>This study explores how <strong>Streptococcus equi subsp. zooepidemicus</strong> invades and survives within epithelial cells, contributing to latent endometritis in mares. The research, led by <strong>Associate Professor Bolette Skive</strong> and <strong>Professor Manfred Rohde</strong>, reveals three distinct bacterial invasion mechanisms.</p>
+                                <p>This study explores how <strong>Streptococcus equi subsp. zooepidemicus</strong> invades and survives within epithelial cells, contributing to <a href="/equine-endometritis" className="text-primary underline">latent endometritis</a> in mares. The research, led by <strong>Associate Professor Bolette Skive</strong> and <strong>Professor Manfred Rohde</strong>, reveals three distinct bacterial invasion mechanisms.</p>
                             </div>
                             <div className="mt-4">
                                 <a href="/images/strepzoo_frontcellinfectmicrobioloriginalresearch.pdf" target="_blank" className="text-primary font-bold hover:underline">View Document</a>{" · "}<a href="https://doi.org/10.3389/fcimb.2017.00465" target="_blank" rel="noopener noreferrer" className="text-primary font-bold hover:underline">DOI 10.3389/fcimb.2017.00465</a>
