@@ -234,7 +234,10 @@
             if (typeof merchantwidget !== 'undefined' && allowedPaths.indexOf(window.location.pathname) !== -1) {
               merchantwidget.start({
                 merchant_id: 5744487013,
-                position: merchantwidget.BOTTOM_LEFT,
+                // Google's script only knows the string 'LEFT_BOTTOM'; the old
+                // merchantwidget.BOTTOM_LEFT was undefined, so the badge fell back
+                // to the right corner on top of the WhatsApp button.
+                position: 'LEFT_BOTTOM',
                 region: 'DK'
               });
             }
