@@ -540,10 +540,14 @@ function shortVideoObject(v) {
     'url': `https://www.youtube.com/shorts/${v.id}`,
     'inLanguage': 'en',
     'transcript': v.transcript,
-    'creator': { '@type': 'Person', '@id': `${BASE_URL}/#morten-petersen`, 'name': 'Morten Rønn Petersen', 'url': `${BASE_URL}/about-us`, 'sameAs': ['https://orcid.org/0000-0002-5085-7243', 'https://www.wikidata.org/wiki/Q141443820'] },
+    'creator': v.by === 'miki' ? MIKI_PERSON : { '@type': 'Person', '@id': `${BASE_URL}/#morten-petersen`, 'name': 'Morten Rønn Petersen', 'url': `${BASE_URL}/about-us`, 'sameAs': ['https://orcid.org/0000-0002-5085-7243', 'https://www.wikidata.org/wiki/Q141443820'] },
     'publisher': { '@type': 'Organization', '@id': `${BASE_URL}/#organization`, 'name': 'bActivate', 'url': BASE_URL },
   };
 }
+const MIKI_PERSON = { '@type': 'Person', '@id': `${BASE_URL}/#anders-bojesen`, 'name': 'Anders Miki Bojesen', 'url': `${BASE_URL}/about-us`, 'sameAs': ['https://orcid.org/0000-0003-4030-0019', 'https://www.wikidata.org/wiki/Q88257686'] };
+const MIKI_SHORTS = (() => {
+  try { return JSON.parse(readFileSync(path.resolve(ROOT, 'src/lib/mikiShorts.json'), 'utf8')).map((v) => ({ ...v, by: 'miki' })); } catch { return []; }
+})();
 const MORTEN_SHORTS = (() => {
   try { return JSON.parse(readFileSync(path.resolve(ROOT, 'src/lib/mortenShorts.json'), 'utf8')); } catch { return []; }
 })();
@@ -1366,7 +1370,7 @@ async function main() {
       if (routeSchema) {
         html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(routeSchema)}</script>\n</head>`);
       }
-      const shortsHere = route === '/podcast' ? MORTEN_SHORTS : MORTEN_SHORTS.filter((v) => v.page === route);
+      const shortsHere = route === '/podcast' ? MORTEN_SHORTS : [...MORTEN_SHORTS, ...MIKI_SHORTS].filter((v) => v.page === route);
       if (shortsHere.length) {
         const shortSchema = { '@context': 'https://schema.org', '@graph': shortsHere.map(shortVideoObject) };
         html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(shortSchema)}</script>\n</head>`);
