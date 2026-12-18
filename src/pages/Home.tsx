@@ -39,7 +39,7 @@ export default function Home() {
 
           <div className={styles.heroVideoWrapper}>
             <div className={styles.videoContainer}>
-              <LiteYouTube id="_1QPkyXkFgs" title="bActivate - Facilitate Mare Pregnancy" className={styles.video} poster="/images/video-cover-1200.webp" posterSrcSet="/images/video-cover-640.webp 640w, /images/video-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" eager />
+              <LiteYouTube id="mgfn2AyUAQw" title="What can I do about a problem mare that won't get pregnant? Dr. Morten Rønn Petersen" className={styles.video} poster="/images/morten-forside-cover-1200.webp" posterSrcSet="/images/morten-forside-cover-640.webp 640w, /images/morten-forside-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" eager />
             </div>
           </div>
         </div>
@@ -60,7 +60,7 @@ export default function Home() {
             </div>
             <div className={styles.howItWorksVideo}>
               <div className={styles.videoContainer}>
-                <LiteYouTube id="acpF8se6Co8" title="How bActivate Works" className={styles.video} poster="/images/how-bactivate-works-cover-640.webp" />
+                <LiteYouTube id="S3keE-CpFV4" title="How bActivate works: finding a hidden uterine infection in a mare. Dr. Morten Rønn Petersen" className={styles.video} poster="/images/morten-how-it-works-cover-640.webp" posterSrcSet="/images/morten-how-it-works-cover-640.webp 640w, /images/morten-how-it-works-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 560px" />
               </div>
             </div>
           </div>
@@ -82,6 +82,25 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Longer interview: Prof. Bojesen */}
+      <section className={styles.whatIsSection}>
+        <div className={styles.container}>
+          <div className={styles.whatIsHeader}>
+            <div className={styles.eyebrowRed}>不受胎牝馬</div>
+            <h2 className={styles.sectionTitleLarge}>不受胎牝馬が空胎のままになる理由</h2>
+            <p className={styles.description}>
+              コペンハーゲン大学獣医微生物学教授で、bActivateの共同開発者であるAnders Miki Bojesen教授が、休眠性の子宮内感染と、活性化培養でそれを見つける方法について解説します（約3分、英語）。
+            </p>
+          </div>
+          <div className={styles.heroVideoWrapper}>
+            <div className={styles.videoContainer}>
+              <LiteYouTube id="_1QPkyXkFgs" title="Problem Mares Solution With Professor Anders Miki Bojesen" className={styles.video} poster="/images/video-cover-1200.webp" posterSrcSet="/images/video-cover-640.webp 640w, /images/video-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" />
+            </div>
+          </div>
+        </div>
+      </section>
+
 
       {/* When to use Section - Two images */}
       <section className={styles.featureSectionWhite}>
