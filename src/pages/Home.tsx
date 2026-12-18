@@ -83,7 +83,7 @@ export default function Home() {
             </div>
             <div className={styles.howItWorksVideo}>
               <div className={styles.videoContainer}>
-                <LiteYouTube id="_1QPkyXkFgs" title="bActivate - Facilitate Mare Pregnancy" className={styles.video} poster="/images/video-cover-1200.webp" posterSrcSet="/images/video-cover-640.webp 640w, /images/video-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" eager />
+                <LiteYouTube id="mgfn2AyUAQw" title="What can I do about a problem mare that won't get pregnant? Dr. Morten Rønn Petersen" className={styles.video} poster="/images/morten-forside-cover-1200.webp" posterSrcSet="/images/morten-forside-cover-640.webp 640w, /images/morten-forside-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" eager />
               </div>
             </div>
           </div>
@@ -107,6 +107,25 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Longer interview: Prof. Bojesen */}
+      <section className={styles.whatIsSection}>
+        <div className={styles.container}>
+          <div className={styles.whatIsHeader}>
+            <div className={styles.eyebrowRed}>Problem mares</div>
+            <h2 className={styles.sectionTitleLarge}>Why problem mares stay empty</h2>
+            <p className={styles.description}>
+              Prof. Anders Miki Bojesen, Professor of Veterinary Microbiology at the University of Copenhagen and co-developer of bActivate, on dormant uterine infections and how activation culture finds them (3 minutes).
+            </p>
+          </div>
+          <div className={styles.heroVideoWrapper}>
+            <div className={styles.videoContainer}>
+              <LiteYouTube id="_1QPkyXkFgs" title="Problem Mares Solution With Professor Anders Miki Bojesen" className={styles.video} poster="/images/video-cover-1200.webp" posterSrcSet="/images/video-cover-640.webp 640w, /images/video-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 860px" />
+            </div>
+          </div>
+        </div>
+      </section>
+
 
       {/* When to use Section - Two images */}
       <section className={styles.featureSectionWhite}>
