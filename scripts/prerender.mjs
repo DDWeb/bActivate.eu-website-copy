@@ -881,7 +881,25 @@ const EXTRA_SCHEMAS = {
   "@graph": [
     {
       "@type": "VideoObject",
-      "name": "bActivate, Facilitate Mare Pregnancy",
+      "name": "What can I do about a problem mare that won't get pregnant? Dr. Morten Rønn Petersen",
+      "description": "Fertile semen, bred at the right time, checked for infection, and still empty. Dr. Morten Rønn Petersen, DVM, PhD, Dipl. ACT, explains why a dormant uterine infection is a common cause in problem mares and how activation culture finds it.",
+      "thumbnailUrl": "https://bactivate.eu/images/morten-forside-cover-1200.webp",
+      "uploadDate": "2026-12-18T10:47:13+00:00",
+      "duration": "PT33S",
+      "inLanguage": "en",
+      "transcript": "What can I do about a problem mare that won't get pregnant? We expect that the semen is fertile, the mare is bred at the right time, and the mare has been checked for uterine infections. In these problem mares, there's a very high risk that the mare is chronically infected with dormant bacteria sitting within the uterine tissue. And the only way to identify these bacteria is to activate them, and when they are metabolically active, they also become sensitive to antibiotics, and then you can treat the mare effectively.",
+      "creator": { "@type": "Person", "@id": "https://bactivate.eu/#morten-petersen", "name": "Morten Rønn Petersen", "url": "https://bactivate.eu/about-us", "sameAs": ["https://orcid.org/0000-0002-5085-7243", "https://www.wikidata.org/wiki/Q141443820"] },
+      "publisher": {
+        "@type": "Organization",
+        "name": "bActivate",
+        "url": "https://bactivate.eu"
+      },
+      "embedUrl": "https://www.youtube.com/embed/mgfn2AyUAQw",
+      "url": "https://www.youtube.com/watch?v=mgfn2AyUAQw"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Problem Mares Solution With Professor Anders Miki Bojesen",
       "description": "bActivate activates dormant Streptococcus zooepidemicus in problem mares, enabling accurate diagnosis and targeted treatment of subclinical endometritis. 83% pregnancy rate at Hagyard Equine Medical Institute.",
       "thumbnailUrl": "https://img.youtube.com/vi/_1QPkyXkFgs/maxresdefault.jpg",
       "uploadDate": "2026-01-27T02:06:12-08:00",
