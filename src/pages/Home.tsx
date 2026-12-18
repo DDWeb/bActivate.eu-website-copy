@@ -65,7 +65,7 @@ export default function Home() {
             </div>
             <div className={styles.howItWorksVideo}>
               <div className={styles.videoContainer}>
-                <LiteYouTube id="acpF8se6Co8" title="How bActivate Works" className={styles.video} poster="/images/how-bactivate-works-cover-640.webp" />
+                <LiteYouTube id="S3keE-CpFV4" title="How bActivate works: finding a hidden uterine infection in a mare. Dr. Morten Rønn Petersen" className={styles.video} poster="/images/morten-how-it-works-cover-640.webp" posterSrcSet="/images/morten-how-it-works-cover-640.webp 640w, /images/morten-how-it-works-cover-1200.webp 1200w" posterSizes="(max-width: 900px) 100vw, 560px" />
               </div>
             </div>
           </div>

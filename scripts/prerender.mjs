@@ -913,17 +913,21 @@ const EXTRA_SCHEMAS = {
     },
     {
       "@type": "VideoObject",
-      "name": "How bActivate Works, The Science Behind Dormant Bacteria",
-      "description": "Explains how dormant bacteria in the mare's uterus evade standard culture tests and how bActivate reactivates them within 48 hours for accurate diagnosis and treatment.",
-      "thumbnailUrl": "https://img.youtube.com/vi/acpF8se6Co8/maxresdefault.jpg",
-      "uploadDate": "2024-03-05T03:18:07-08:00",
+      "name": "How bActivate works: finding a hidden uterine infection in a mare. Dr. Morten Rønn Petersen",
+      "description": "Dr. Morten Rønn Petersen, DVM, PhD, Dipl. ACT, explains activation culture step by step: a uterine sample, bActivate placed in the uterus, a new sample two days later, then treatment according to the sensitivity results.",
+      "thumbnailUrl": "https://bactivate.eu/images/morten-how-it-works-cover-1200.webp",
+      "uploadDate": "2026-12-18T11:14:13+00:00",
+      "duration": "PT37S",
+      "inLanguage": "en",
+      "transcript": "How do you find a hidden uterine infection in a mare? These hidden uterine infections are a common scenario in problem mares. The key is to activate the bacteria hiding within the uterus so that they become metabolically active. They come to the surface of the uterus, and then you can identify them and treat them. You do a uterine culture, and right after that, you deposit bActivate in the uterus of the mare. Then you come back two days later and repeat the uterine sampling. Then you treat according to the sensitivity. You treat locally and systemically with antibiotics.",
+      "creator": { "@type": "Person", "@id": "https://bactivate.eu/#morten-petersen", "name": "Morten Rønn Petersen", "url": "https://bactivate.eu/about-us", "sameAs": ["https://orcid.org/0000-0002-5085-7243", "https://www.wikidata.org/wiki/Q141443820"] },
       "publisher": {
         "@type": "Organization",
         "name": "bActivate",
         "url": "https://bactivate.eu"
       },
-      "embedUrl": "https://www.youtube.com/embed/acpF8se6Co8",
-      "url": "https://www.youtube.com/watch?v=acpF8se6Co8"
+      "embedUrl": "https://www.youtube.com/embed/S3keE-CpFV4",
+      "url": "https://www.youtube.com/watch?v=S3keE-CpFV4"
     }
   ]
 },
