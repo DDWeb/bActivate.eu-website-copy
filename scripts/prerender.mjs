@@ -156,11 +156,83 @@ function getPodcastSchema() {
 const podcastSchema = getPodcastSchema();
 if (podcastSchema) ROUTE_SCHEMAS['/podcast'] = podcastSchema;
 
-ROUTE_SCHEMAS['/'] = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  'mainEntity': getFaqItems('homeFaqItems'),
+// Videos embedded on the home page only (moved out of index.html, where every page claimed them).
+const HOME_VIDEOS = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "Problem Mares Solution With Professor Anders Miki Bojesen",
+      "description": "bActivate activates dormant Streptococcus zooepidemicus in problem mares, enabling accurate diagnosis and targeted treatment of subclinical endometritis. 83% pregnancy rate at Hagyard Equine Medical Institute.",
+      "thumbnailUrl": "https://img.youtube.com/vi/_1QPkyXkFgs/maxresdefault.jpg",
+      "uploadDate": "2023-04-01",
+      "publisher": {
+        "@type": "Organization",
+        "name": "bActivate",
+        "url": "https://bactivate.eu"
+      },
+      "embedUrl": "https://www.youtube.com/embed/_1QPkyXkFgs",
+      "url": "https://www.youtube.com/watch?v=_1QPkyXkFgs"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "What can I do about a problem mare that won't get pregnant? Dr. Morten Rønn Petersen",
+      "description": "Fertile semen, bred at the right time, checked for infection, and still empty. Dr. Morten Rønn Petersen explains why a dormant uterine infection is a common cause in problem mares and how activation culture finds it.",
+      "thumbnailUrl": "https://bactivate.jp/images/morten-forside-cover-1200.webp",
+      "uploadDate": "2026-12-18T10:47:13+00:00",
+      "duration": "PT33S",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "name": "Morten Rønn Petersen",
+        "sameAs": [
+          "https://orcid.org/0000-0002-5085-7243",
+          "https://www.wikidata.org/wiki/Q141443820"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "bActivate",
+        "url": "https://bactivate.eu"
+      },
+      "embedUrl": "https://www.youtube.com/embed/mgfn2AyUAQw",
+      "url": "https://www.youtube.com/watch?v=mgfn2AyUAQw"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "How bActivate works: finding a hidden uterine infection in a mare. Dr. Morten Rønn Petersen",
+      "description": "Dr. Morten Rønn Petersen explains activation culture step by step: a uterine sample, bActivate placed in the uterus, a new sample two days later, then treatment according to the sensitivity results.",
+      "thumbnailUrl": "https://bactivate.jp/images/morten-how-it-works-cover-1200.webp",
+      "uploadDate": "2026-12-18T11:14:13+00:00",
+      "duration": "PT37S",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "name": "Morten Rønn Petersen",
+        "sameAs": [
+          "https://orcid.org/0000-0002-5085-7243",
+          "https://www.wikidata.org/wiki/Q141443820"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "bActivate",
+        "url": "https://bactivate.eu"
+      },
+      "embedUrl": "https://www.youtube.com/embed/S3keE-CpFV4",
+      "url": "https://www.youtube.com/watch?v=S3keE-CpFV4"
+    }
+  ]
 };
+
+ROUTE_SCHEMAS['/'] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    'mainEntity': getFaqItems('homeFaqItems'),
+  },
+  HOME_VIDEOS,
+];
 
 ROUTE_SCHEMAS['/shop'] = [
   ROUTE_SCHEMAS['/shop'],

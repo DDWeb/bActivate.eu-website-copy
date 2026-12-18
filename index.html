@@ -237,60 +237,6 @@
   }
   </script>
 
-  <!-- Structured Data - VideoObject (4 YouTube videos) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "VideoObject",
-        "name": "Problem Mares Solution With Professor Anders Miki Bojesen",
-        "description": "bActivate activates dormant Streptococcus zooepidemicus in problem mares, enabling accurate diagnosis and targeted treatment of subclinical endometritis. 83% pregnancy rate at Hagyard Equine Medical Institute.",
-        "thumbnailUrl": "https://img.youtube.com/vi/_1QPkyXkFgs/maxresdefault.jpg",
-        "uploadDate": "2023-04-01",
-        "publisher": { "@type": "Organization", "name": "bActivate", "url": "https://bactivate.eu" },
-        "embedUrl": "https://www.youtube.com/embed/_1QPkyXkFgs",
-        "url": "https://www.youtube.com/watch?v=_1QPkyXkFgs"
-      },
-      {
-        "@type": "VideoObject",
-        "name": "What can I do about a problem mare that won't get pregnant? Dr. Morten Rønn Petersen",
-        "description": "Fertile semen, bred at the right time, checked for infection, and still empty. Dr. Morten Rønn Petersen explains why a dormant uterine infection is a common cause in problem mares and how activation culture finds it.",
-        "thumbnailUrl": "https://bactivate.jp/images/morten-forside-cover-1200.webp",
-        "uploadDate": "2026-12-18T10:47:13+00:00",
-        "duration": "PT33S",
-        "inLanguage": "en",
-        "creator": { "@type": "Person", "name": "Morten Rønn Petersen", "sameAs": ["https://orcid.org/0000-0002-5085-7243", "https://www.wikidata.org/wiki/Q141443820"] },
-        "publisher": { "@type": "Organization", "name": "bActivate", "url": "https://bactivate.eu" },
-        "embedUrl": "https://www.youtube.com/embed/mgfn2AyUAQw",
-        "url": "https://www.youtube.com/watch?v=mgfn2AyUAQw"
-      },
-      {
-        "@type": "VideoObject",
-        "name": "How bActivate works: finding a hidden uterine infection in a mare. Dr. Morten Rønn Petersen",
-        "description": "Dr. Morten Rønn Petersen explains activation culture step by step: a uterine sample, bActivate placed in the uterus, a new sample two days later, then treatment according to the sensitivity results.",
-        "thumbnailUrl": "https://bactivate.jp/images/morten-how-it-works-cover-1200.webp",
-        "uploadDate": "2026-12-18T11:14:13+00:00",
-        "duration": "PT37S",
-        "inLanguage": "en",
-        "creator": { "@type": "Person", "name": "Morten Rønn Petersen", "sameAs": ["https://orcid.org/0000-0002-5085-7243", "https://www.wikidata.org/wiki/Q141443820"] },
-        "publisher": { "@type": "Organization", "name": "bActivate", "url": "https://bactivate.eu" },
-        "embedUrl": "https://www.youtube.com/embed/S3keE-CpFV4",
-        "url": "https://www.youtube.com/watch?v=S3keE-CpFV4"
-      },
-      {
-        "@type": "VideoObject",
-        "name": "When to Use bActivate, Indications for Problem Mares",
-        "description": "Covers the clinical indications for bActivate: mares that fail to conceive despite breeding to fertile stallions, mares with recurring uterine fluid, and mares with previous uterine infections.",
-        "thumbnailUrl": "https://img.youtube.com/vi/sVS0kj84lMA/maxresdefault.jpg",
-        "uploadDate": "2023-08-01",
-        "publisher": { "@type": "Organization", "name": "bActivate", "url": "https://bactivate.eu" },
-        "embedUrl": "https://www.youtube.com/embed/sVS0kj84lMA",
-        "url": "https://www.youtube.com/watch?v=sVS0kj84lMA"
-      }
-    ]
-  }
-  </script>
 </head>
   <body>
   <!-- Google Tag Manager (noscript) -->
@@ -374,38 +320,6 @@
       };
       // Kept so a cached copy of the previous bundle keeps working.
       window.loadTracking = function () { window.setConsent(true); };
-      // Google Merchant badge: shown to all, lazily, so it stays off the initial render.
-      var badgeLoaded = false;
-      function loadBadge() {
-        if (badgeLoaded) return;
-        badgeLoaded = true;
-        var allowedPaths = ['/', '/shop', '/studies-effect'];
-        function tryStartMerchantWidget() {
-          try {
-            if (typeof merchantwidget !== 'undefined' && allowedPaths.indexOf(window.location.pathname) !== -1) {
-              merchantwidget.start({
-                merchant_id: 5744487013,
-                position: merchantwidget.BOTTOM_LEFT,
-                region: 'DK'
-              });
-            }
-          } catch (e) {}
-        }
-        addScript('https://www.gstatic.com/shopping/merchant/merchantwidget.js', function () {
-          tryStartMerchantWidget();
-          // Re-check on SPA navigation
-          window.addEventListener('popstate', tryStartMerchantWidget);
-          var origPushState = history.pushState;
-          history.pushState = function () {
-            origPushState.apply(this, arguments);
-            setTimeout(tryStartMerchantWidget, 100);
-          };
-        });
-      }
-      ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (t) {
-        window.addEventListener(t, loadBadge, { once: true, passive: true });
-      });
-      setTimeout(loadBadge, 5000);
     })();
   </script>
   </body>
