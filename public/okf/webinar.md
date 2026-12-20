@@ -30,11 +30,11 @@ the audio and the host's cues. Watch the full episode:
 ## Key takeaways
 
 - A problem mare is one bred three or more times to fertile semen without conceiving. Roughly 5 to 10 percent of a broodmare population ends a season open (not pregnant).
-- According to Bojesen and Petersen, around 80 percent of problem mares carry a dormant *Streptococcus zooepidemicus* infection, a hidden ("latent") endometritis that produces few or no clinical signs.
+- In the published activation studies, 47 to 87 percent of selected problem mares tested activation-positive: they carried a dormant *Streptococcus zooepidemicus* infection, a hidden ("latent") endometritis that produces few or no clinical signs.
 - Dormant streptococci shut down their metabolism, so they do not grow on standard culture. The bacteria also hide inside the mare's own uterine cells and as deep as about 10 mm into the uterine lining, which is why standard swabs return false negatives.
-- Standard swab culture detects only about one third of positive mares. Flush (lavage) or biopsy raise this to roughly 60 to 70 percent. Dormant streptococci are still missed unless an activation medium like bActivate is used.
-- Three risk factors each independently flag a high (about 80 percent) probability of dormant infection: age 12 or older, three or more foals, or a previous episode of endometritis or abortion. Any one is enough.
-- **Hagyard Equine Medical Institute study (Dr. Kristina Lu, ~64 problem mares, from 2010):** about 70 percent became pregnant, and at least 32 delivered live foals (some were sold pregnant and lost to follow-up).
+- In a direct comparison, swab culture found 34 percent of infected mares and biopsy culture 82 percent (Nielsen 2005). Dormant streptococci are still missed unless an activation medium like bActivate is used.
+- Three risk factors each flag a mare for activation: age 12 or older, three or more foals, or a previous episode of endometritis or abortion. Any one is enough.
+- **Hagyard Equine Medical Institute study (Dr. Kristina Lu, ~64 problem mares, from 2010):** 83 percent became pregnant (53 of 64) and 70 percent foaled (Clinical Theriogenology 2014).
 - **Kildangan Stud / Godolphin study (Dr. Meta Osborne, 19 problem mares):** 16 were activation positive and treated with penicillin; 14 of the 19 carried a live foal the following year, at an average of 1.1 cycles per mare.
 - **Re-activation study (19 activation-positive mares):** after activation and full local plus systemic treatment, 18 of 19 were sterile (no growth) when activated again the next cycle. The single positive mare had received only local, not systemic, treatment.
 - The protocol fits a normal reproductive practice: sample the uterus, infuse 10 ml of bActivate, wait about 48 hours, re-sample and culture. If streptococci are activated, treat locally and systemically with penicillin (three days), since streptococci are almost always penicillin sensitive.
@@ -154,6 +154,8 @@ episode of endometritis or abortion. Any one of them puts the mare in the high
 probability category. Several studies document that around 12 years of age is a
 turning point.
 
+*Editor's note: in the published activation studies, 47 to 87 percent of the selected problem mares tested activation-positive (Hagyard 2014, Kildangan 2018, Copenhagen 2025).*
+
 ### Why infection builds up over time
 
 **Prof. Bojesen:** A mare can get infected with her first pregnancy or first
@@ -175,7 +177,8 @@ Institute, led by Dr. Kristina Lu.
 Kentucky and introduced the vets at Hagyard to our findings. That led them to
 try it in a selected group of broodmares that had been barren, some of them for
 years. We started around 2010. About 70 percent of those problem mares became
-pregnant, and the majority that we followed produced a foal. The fascinating
+pregnant, and the majority that we followed produced a foal.
+*(Editor's note: the published Hagyard figures are an 83 percent pregnancy rate, 53 of 64, and a 70 percent foaling rate, Clinical Theriogenology 2014.)* The fascinating
 thing is that these mares had looked dry, with no clinical symptoms, and after
 activation they would show purulent discharge and fluid, and you could recover a
 substantial amount of bacteria.
@@ -331,6 +334,8 @@ percent, about twice as good. But even with flush or biopsy you will very rarely
 find the dormant streptococci, because all three methods depend on the bacteria
 growing. If they do not grow, you miss them, which is why you need an activation
 medium like bActivate.
+
+*Editor's note: in a direct comparison, swab culture found 34 percent of infected mares and biopsy culture 82 percent (Nielsen, Theriogenology 2005).*
 
 **Martin Hinz:** Why do people still use the swab?
 

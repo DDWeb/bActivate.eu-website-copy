@@ -23,8 +23,9 @@ obvious clinical signs.
 
 ## Why problem mares are hard to diagnose
 
-Between 70 and 80 percent of problem mares carry hidden uterine infections, yet
-standard diagnostic swabs miss infection in more than 60 percent of cases. The
+In the published activation studies, 47 to 87 percent of selected problem mares
+carried a hidden uterine infection, yet a standard swab found only 34 percent of
+infected mares in a direct comparison (Nielsen 2005). The
 reason is that a portion of the responsible bacteria, *Streptococcus equi*
 subspecies *zooepidemicus*, can persist in a dormant state inside the
 endometrium. Dormant bacteria do not grow on a conventional culture plate, so

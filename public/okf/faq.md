@@ -44,9 +44,9 @@ bacteria back into active growth.
 ## What is a problem mare?
 
 A problem mare is a broodmare that has failed to conceive across three or more
-breeding cycles despite being bred to a fertile stallion. Between 70 and 80
-percent of problem mares carry hidden uterine infections, a frequent and
-under-diagnosed cause of repeated breeding failure.
+breeding cycles despite being bred to a fertile stallion. In the published activation
+studies, 47 to 87 percent of selected problem mares carried a hidden uterine
+infection, a frequent and under-diagnosed cause of repeated breeding failure.
 
 ## Who can use bActivate?
 
