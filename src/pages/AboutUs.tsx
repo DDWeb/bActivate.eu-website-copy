@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 
 import { useEffect } from 'react';
 import styles from './AboutUs.module.css';
@@ -17,7 +18,7 @@ export default function AboutUs() {
                             <div className={styles.eyebrow}>About bActivate</div>
                             <h1 className={styles.title}>The researchers behind bActivate</h1>
                             <div className={styles.lead}>
-                                <p>The concept behind bActivate (promoting bacterial-activation) was discovered by Morten Rønn Petersen, DVM, PhD and Professor Anders Miki Bojesen, DVM, PhD. They both have extensive experience with bacterial endometritis in mares and have published several scientific papers on the subject.</p>
+                                <p>The concept behind bActivate (promoting bacterial-activation) was discovered by Morten Rønn Petersen, DVM, PhD and Professor Anders Miki Bojesen, DVM, PhD. They both have extensive experience with <Link to="/equine-endometritis">bacterial endometritis</Link> in mares and have published several scientific papers on the subject.</p>
                             </div>
                         </div>
                     </div>

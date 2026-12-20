@@ -68,6 +68,14 @@ export default function BlogPost() {
                     <h1 className="text-3xl font-bold mb-2" dangerouslySetInnerHTML={{ __html: post.title }} />
                     <div className="text-gray-500 text-sm mb-8">{`Published ${post.date}${updated ? `, updated ${updated}` : ''}`}</div>
                     <div className="prose max-w-none" dangerouslySetInnerHTML={{ __html: post.content }} />
+                    {/* Next step: content to method to candidate check to shop, so readers (and link equity) move on from every post */}
+                    <p className="next-step" style={{ marginTop: '2rem', paddingTop: '1.25rem', borderTop: '1px solid #e5e7eb', lineHeight: 1.7 }}>
+                        {post.slug === 'positive-activation-culture-what-happens-next' ? (
+                            <>Ready for the next cycle? <Link to="/shop" className="text-primary hover:underline">Order bActivate</Link> online, or find <Link to="/our-distributors" className="text-primary hover:underline">a distributor in your country</Link>.</>
+                        ) : (
+                            <>Suspect a dormant infection? See how an <Link to="/activation-culture" className="text-primary hover:underline">activation culture</Link> works, check whether <Link to="/is-my-mare-a-candidate" className="text-primary hover:underline">your mare is a candidate</Link>, and when your vet is ready, <Link to="/shop" className="text-primary hover:underline">order bActivate</Link>.</>
+                        )}
+                    </p>
                     <div className="not-prose" style={{ marginTop: '2rem' }}><MortenShort path={`/blog/${post.slug}`} /><MikiShort path={`/blog/${post.slug}`} /></div>
                     {related.length > 0 && (
                         <section aria-label="Related reading" style={{ marginTop: '3rem', borderTop: '1px solid #e5e7eb', paddingTop: '1.5rem' }}>

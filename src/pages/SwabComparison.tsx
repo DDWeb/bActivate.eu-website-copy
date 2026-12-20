@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useEffect } from 'react';
 import InternalLinks from '@/components/InternalLinks';
 import FAQSection from '@/components/FAQSection';
@@ -14,7 +15,7 @@ export default function SwabComparison() {
             <section className="py-16">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <h1 className="text-3xl font-bold mb-4">Swab culture vs biopsy vs bActivate: how do you find a hidden uterine infection?</h1>
-                    <p className="text-gray-700 leading-relaxed mb-8">If your mare keeps coming back empty despite a clean culture and cytology, the problem may not be the mare. It may be the test. The three diagnostic options differ enormously in what they can detect, and none of the standard methods can find bacteria that are dormant. Here is the honest comparison, with each figure attributed to the study that reports it. The third option, activation culture with bActivate, wakes those bacteria first and then cultures a normal swab 48 hours later.</p>
+                    <p className="text-gray-700 leading-relaxed mb-8">If your mare keeps coming back empty despite a <Link to="/blog/why-a-clean-swab-does-not-rule-out-infection-in-a-problem-mare">clean culture</Link> and cytology, the problem may not be the mare. It may be the test. The three diagnostic options differ enormously in what they can detect, and none of the standard methods can find bacteria that are dormant. Here is the honest comparison, with each figure attributed to the study that reports it. The third option, activation culture with bActivate, wakes those bacteria first and then cultures a normal swab 48 hours later.</p>
 
                     <div className="overflow-x-auto mb-4">
                         <table className="w-full border-collapse text-sm">
@@ -57,7 +58,7 @@ export default function SwabComparison() {
                     <p className="text-gray-500 text-sm mb-10">Sources: Nielsen JM, Theriogenology 2005;64:510-518 (swab vs biopsy sensitivity). Petersen MR et al., Veterinary Microbiology 2015;179:119-125, DOI 10.1016/j.vetmic.2015.06.006, <a href="https://www.researchgate.net/publication/279630136_Activation_of_persistent_Streptococcus_equi_subspecies_zooepidemicus_in_mares_with_subclinical_endometritis" target="_blank" rel="noopener noreferrer" className="underline">full text on ResearchGate</a> (placebo-controlled activation study). The comparisons measure different things and come from different studies; they are shown together as a decision aid, not as a head-to-head trial.</p>
 
                     <h2 className="text-2xl font-bold mb-3">Why a clean culture and cytology does not rule out infection</h2>
-                    <p className="text-gray-700 leading-relaxed mb-6">All culture-based methods depend on bacteria growing. Dormant Streptococcus equi subsp. zooepidemicus sits in a low-metabolic persister state deep in the endometrium, in foci 300 to 500 micrometres below the surface a swab can reach (<a href='https://clinicaltheriogenology.net/index.php/CT/article/view/12588' target='_blank' rel='noopener noreferrer'>Petersen et al., Clinical Theriogenology 2009</a>). It does not grow on the plate, so the lab reports a negative, and the mare is bred again on a false all-clear.</p>
+                    <p className="text-gray-700 leading-relaxed mb-6">All culture-based methods depend on bacteria growing. Dormant <Link to="/blog/streptococcus-zooepidemicus-in-horses">Streptococcus equi subsp. zooepidemicus</Link> sits in a low-metabolic persister state deep in the endometrium, in foci 300 to 500 micrometres below the surface a swab can reach (<a href='https://clinicaltheriogenology.net/index.php/CT/article/view/12588' target='_blank' rel='noopener noreferrer'>Petersen et al., Clinical Theriogenology 2009</a>). It does not grow on the plate, so the lab reports a negative, and the mare is bred again on a false all-clear.</p>
 
                     <h2 className="text-2xl font-bold mb-3">Where bActivate fits</h2>
                     <p className="text-gray-700 leading-relaxed mb-6">bActivate does not replace your usual diagnostics. It is the step before them: the veterinarian instils 10 ml into the uterus during early oestrus, the growth medium signals dormant bacteria to resume growth, and 48 hours later a standard culture shows what was hiding. From there, everything is familiar practice: the veterinarian identifies the bacteria and prescribes targeted antibiotics, and the mare is bred in the following cycle.</p>
@@ -65,9 +66,9 @@ export default function SwabComparison() {
                     <h2 className="text-2xl font-bold mb-3">Which method should I ask my veterinarian about?</h2>
                     <p className="text-gray-700 leading-relaxed mb-2">A practical rule of thumb, to discuss with your veterinarian:</p>
                     <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-10">
-                        <li><strong>First workup of a mare that failed a cycle or two:</strong> start with standard diagnostics, ideally low-volume lavage or biopsy culture rather than a plain swab.</li>
+                        <li><strong>First workup of a mare that failed a cycle or two:</strong> start with standard diagnostics, ideally <Link to="/blog/uterine-lavage-mare-when-and-why">low-volume lavage</Link> or biopsy culture rather than a plain swab.</li>
                         <li><strong>Problem mare with clean swabs:</strong> repeated negatives plus continued failure to conceive is exactly the profile where dormant infection is likely (47 to 87% of problem mares in the published series carried one). This is where activation with bActivate is indicated.</li>
-                        <li><strong>Older mare, previous endometritis, or three or more foals:</strong> each of these risk factors independently predicts a high probability of dormant infection. Consider activation as part of the off-season workup.</li>
+                        <li><strong>Older mare, previous endometritis, or three or more foals:</strong> each of these <Link to="/is-my-mare-a-candidate">risk factors</Link> independently predicts a high probability of dormant infection. Consider activation as part of the off-season workup.</li>
                     </ul>
                 </div>
             </section>

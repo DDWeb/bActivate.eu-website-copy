@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 
 import { useEffect } from 'react';
 import styles from './HowToUse.module.css';
@@ -85,7 +86,7 @@ export default function HowToUse() {
                 <div className={styles.container}>
                     <h2 className={styles.title}>Instructions for use</h2>
                     <div className={styles.textBlock}>
-                        <p className="mb-4">Bacterial culture, activation and standard endometritis treatment should be conducted when the mare is in estrus, activation ideally taking place in early estrus (moderate uterine edema, largest follicle over 20 mm) to allow as much of the treatment during estrus as possible.</p>
+                        <p className="mb-4">Bacterial culture, activation and standard <Link to="/equine-endometritis">endometritis</Link> treatment should be conducted when the mare is in estrus, activation ideally taking place in early estrus (moderate uterine edema, largest follicle over 20 mm) to allow as much of the treatment during estrus as possible.</p>
                         <p className="mb-4">This protocol is published in the veterinary reference literature. It is set out in <em>Equine Reproductive Procedures</em>, 2nd edition (Wiley-Blackwell, 2021), chapter 38, &quot;Latent Uterine Bacterial Infections&quot;, a reference manual edited by Prof. John Dascanio (Texas Tech University) and Prof. Patrick McCue (Colorado State University). Full citation under References below.</p>
 
                         <h3 className="text-xl font-bold mb-4">The following steps should be included</h3>
@@ -108,7 +109,7 @@ export default function HowToUse() {
                             />
                         </div>
 
-                        <p className="mb-4 mt-8">When Strep zoo is isolated only after activation, or if bacteria are increased in numbers following activation, the mare is chronically infected and local and systemic antimicrobial therapy should be initiated. If intrauterine fluid and secretions are present uterine lavage, with or without mucolytic additives, in conjunction with ecbolic treatment to help clear/clean the uterus may also be indicated.</p>
+                        <p className="mb-4 mt-8">When Strep zoo is isolated only after activation, or if bacteria are increased in numbers following activation, the mare is chronically infected and local and systemic antimicrobial therapy should be initiated. If <Link to="/blog/fluid-in-mares-uterus-after-breeding">intrauterine fluid</Link> and secretions are present <Link to="/blog/uterine-lavage-mare-when-and-why">uterine lavage</Link>, with or without mucolytic additives, in conjunction with ecbolic treatment to help clear/clean the uterus may also be indicated.</p>
                         <p className="mb-4">Bacterial cultures are performed both before and after activation because some mares may be culture positive for E. coli before activation, but only culture positive for Strep. zoo after activation. If only a post activation sample is recovered, important information related to treatment could be missed.<br />Activation with bActivate is a diagnostic aid: it makes a chronic infection visible, so the veterinarian can treat it according to the sensitivity test.</p>
 
                         <h3 className="text-xl font-bold mb-2 mt-8">Precautions</h3>
