@@ -7,6 +7,7 @@ import LiteYouTube from '@/components/LiteYouTube';
 import InternalLinks from '@/components/InternalLinks';
 import ProductFacts from '@/components/ProductFacts';
 import KeyTakeaways from '@/components/KeyTakeaways';
+import MostRead from '@/components/MostRead';
 
 export default function Home() {
   useEffect(() => {
@@ -71,6 +72,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <MostRead />
 
       {/* What is bActivateSection */}
       <section className={styles.whatIsSection}>
