@@ -1537,6 +1537,83 @@ function syncStaticPages() {
     writeFileSync(p, html, 'utf8');
     console.log(`  ✓ static ${rel} synced with the current header, footer and stylesheet`);
   }
+  syncStaticTracking(home);
+}
+
+// Hand-made pages do not run the React app, so they get no CookieBanner and none of the Consent
+// Mode script in index.html. Give every one of them the same consent script as the app (copied from
+// the built home page, so it never drifts) plus a plain-JS copy of CookieBanner. Old hard-coded tags
+// (GTM without consent, the satellite GA4 stream G-QN8HR5465G, an ungated Affiliatly loader) are
+// removed first: the consent script loads GTM for everyone and Affiliatly only after an accept.
+const TRACKED_STATIC_PAGES = [
+  'glossary/index.html',
+  'is-my-mare-a-candidate/index.html',
+  'affiliate-program/index.html',
+  'candidate.html',
+  'donate.html',
+];
+const STATIC_BANNER = `
+<!-- Cookie banner for static pages: same key, text and choice as src/components/CookieBanner.tsx -->
+<style>
+.ck-overlay{position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;padding:1rem}
+.ck-banner{width:100%;max-width:760px;background:#fff;border-radius:14px;border-top:4px solid #901820;box-shadow:0 10px 40px rgba(0,0,0,.25);padding:1.5rem 1.75rem;display:flex;flex-direction:column;gap:1rem;font-family:inherit}
+.ck-title{display:block;font-size:1.15rem;font-weight:700;color:#1a1a1a;margin-bottom:.35rem}
+.ck-banner p{margin:0;font-size:.95rem;line-height:1.55;color:#444}
+.ck-banner a{color:#901820;text-decoration:underline}
+.ck-buttons{display:flex;gap:.75rem;justify-content:flex-end;flex-wrap:wrap}
+.ck-buttons button{border:0;border-radius:8px;padding:.7rem 1.5rem;font-size:1rem;font-weight:600;cursor:pointer;font-family:inherit}
+.ck-decline{background:#f0f0f0;color:#333}.ck-decline:hover{background:#e4e4e4}
+.ck-accept{background:#2d6a4f;color:#fff}.ck-accept:hover{background:#255a42}
+@media (max-width:600px){.ck-banner{padding:1.25rem}.ck-buttons{justify-content:stretch}.ck-buttons button{flex:1}}
+</style>
+<script>
+(function () {
+  var KEY = 'cookie_consent';
+  var choice = null;
+  try { choice = localStorage.getItem(KEY); } catch (e) { /* private mode: show the banner */ }
+  if (choice) return;
+  setTimeout(function () {
+    var o = document.createElement('div');
+    o.className = 'ck-overlay';
+    o.setAttribute('role', 'dialog');
+    o.setAttribute('aria-modal', 'true');
+    o.setAttribute('aria-label', 'Cookie consent');
+    o.innerHTML = '<div class="ck-banner"><div><strong class="ck-title">We use cookies</strong>' +
+      '<p>We measure how the site is used. If you accept, we also let Google and Meta show you bActivate information on other websites. ' +
+      'Until you choose, nothing is stored on your device. <a href="/privacy-policy">Privacy policy</a>.</p></div>' +
+      '<div class="ck-buttons"><button type="button" class="ck-decline">Decline</button>' +
+      '<button type="button" class="ck-accept">Accept</button></div></div>';
+    function choose(accepted) {
+      try { localStorage.setItem(KEY, accepted ? 'accepted' : 'declined'); } catch (e) { /* ignore */ }
+      if (window.setConsent) window.setConsent(accepted);
+      o.remove();
+    }
+    o.querySelector('.ck-decline').addEventListener('click', function () { choose(false); });
+    o.querySelector('.ck-accept').addEventListener('click', function () { choose(true); });
+    document.body.appendChild(o);
+  }, 400);
+})();
+</script>
+`;
+function syncStaticTracking(home) {
+  const consent = (home.match(/<script>\s*\(function \(\) \{(?:(?!<\/script>)[\s\S])*?cookie_consent[\s\S]*?<\/script>/) || [])[0];
+  if (!consent || !consent.includes('GTM-WZLKN7T3')) throw new Error('syncStaticTracking: consent script not found in dist/index.html');
+  for (const rel of TRACKED_STATIC_PAGES) {
+    const p = path.resolve(ROOT, 'dist', rel);
+    let html;
+    try { html = readFileSync(p, 'utf8'); } catch { continue; }
+    html = html
+      .replace(/[ \t]*<!-- Google Tag Manager -->[\s\S]*?<!-- End Google Tag Manager -->\n?/, '')
+      .replace(/[ \t]*<!-- Google tag \(gtag\.js\) -->\n?/, '')
+      .replace(/[ \t]*<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-QN8HR5465G"><\/script>\n?/, '')
+      .replace(/[ \t]*<script>(?:(?!<\/script>)[\s\S])*?gtag\(["']config["'],\s*["']G-QN8HR5465G["']\)(?:(?!<\/script>)[\s\S])*?<\/script>\n?/, '')
+      .replace(/[ \t]*<script>var url = "https:\/\/static\.affiliatly\.com[^\n]*?<\/script>\n?/, '');
+    if (/G-QN8HR5465G|static\.affiliatly\.com\/framework/.test(html)) throw new Error(`syncStaticTracking: old tag left in ${rel}`);
+    if (!html.includes('</body>')) throw new Error(`syncStaticTracking: no </body> in ${rel}`);
+    html = html.replace('</body>', () => `${STATIC_BANNER}${consent}\n</body>`);
+    writeFileSync(p, html, 'utf8');
+    console.log(`  ✓ static ${rel} tracking via consent script + banner`);
+  }
 }
 
 // /llms-full.txt: the whole Open Knowledge Format bundle in one file, in reading
