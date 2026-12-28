@@ -11,8 +11,8 @@ const More = ({ children }: { children: React.ReactNode }) => <p className="text
 
 export default function EquineEndometritis() {
     useEffect(() => {
-        document.title = 'Equine Endometritis, Clinical and Subclinical: Diagnosis';
-        document.querySelector('meta[name="description"]')?.setAttribute('content', 'Endometritis in mares: clinical and subclinical forms, why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.');
+        document.title = 'Equine Endometritis: Chronic and Subclinical Forms in Mares';
+        document.querySelector('meta[name="description"]')?.setAttribute('content', 'Chronic endometritis in mares and its subclinical form: why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.');
     }, []);
     return (
         <main>

@@ -101,8 +101,8 @@ export const blogPosts = [
   {
     slug: "why-a-clean-swab-does-not-rule-out-infection-in-a-problem-mare",
     title: "Culture Came Back Clean, but She Still Didn't Take",
-    metaTitle: "Culture Came Back Clean, but She Still Didn't Take",
-    metaDescription: "A swab culture finds only 34% of infected mares, a biopsy culture 82% (Nielsen 2005). Why a clean swab does not clear a problem mare, and what to do next.",
+    metaTitle: "Clean Swab but Mare Not Pregnant? Why Culture Misses It",
+    metaDescription: "A clean swab does not clear a mare that won't get pregnant: swab culture finds 34% of infected mares, biopsy culture 82% (Nielsen 2005). What to do next.",
     date: "14. June 2026",
     updated: "11. September 2026",
     image: "/images/horses-2504677_1920.jpg",

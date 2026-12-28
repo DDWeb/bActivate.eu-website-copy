@@ -663,8 +663,8 @@ const PAGE_META = {
     description: 'Activation culture finds dormant Streptococcus zooepidemicus that a normal swab misses: what it is, which mares it is for, the steps and the studies.',
   },
   '/equine-endometritis': {
-    title: 'Equine Endometritis, Clinical and Subclinical: Diagnosis',
-    description: 'Endometritis in mares: clinical and subclinical forms, why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.',
+    title: 'Equine Endometritis: Chronic and Subclinical Forms in Mares',
+    description: 'Chronic endometritis in mares and its subclinical form: why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.',
   },
   '/blog/mare-absorbed-early-pregnancy-loss-signs-causes': {
     title: 'Mare Absorbed at 30 Days: Signs, Causes, Next Steps',
@@ -727,8 +727,8 @@ const PAGE_META = {
     description: 'Breaking up biofilm does not remove the dormant streptococci beneath it. Why a swab misses them, and why activation and culture come before treatment.',
   },
   '/blog/why-a-clean-swab-does-not-rule-out-infection-in-a-problem-mare': {
-    title: "Culture Came Back Clean, but She Still Didn't Take",
-    description: 'A swab culture finds only 34% of infected mares, a biopsy culture 82% (Nielsen 2005). Why a clean swab does not clear a problem mare, and what to do next.',
+    title: "Clean Swab but Mare Not Pregnant? Why Culture Misses It",
+    description: 'A clean swab does not clear a mare that won\'t get pregnant: swab culture finds 34% of infected mares, biopsy culture 82% (Nielsen 2005). What to do next.',
   },
   '/blog/addressing-challenges-of-problem-mares': {
     title: 'The Problem Mare: Why She Stays Empty and What to Check First',
@@ -1420,8 +1420,8 @@ async function main() {
         '/equine-endometritis': {
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          'name': 'Equine Endometritis, Clinical and Subclinical: Diagnosis',
-          'description': 'Endometritis in mares: clinical and subclinical forms, why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.',
+          'name': 'Equine Endometritis: Chronic and Subclinical Forms in Mares',
+          'description': 'Chronic endometritis in mares and its subclinical form: why a swab finds only 34 %, how activation culture and biopsy compare, and what the vet does next.',
           'url': `${BASE_URL}/equine-endometritis`,
           'inLanguage': 'en',
           'about': { '@type': 'MedicalCondition', 'name': 'Subclinical Endometritis in Mares', '@id': `${BASE_URL}/#subclinical-endometritis` },
