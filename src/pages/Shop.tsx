@@ -41,7 +41,7 @@ export default function Shop() {
                     "priceCurrency": "EUR",
                     "availability": "https://schema.org/InStock",
                     "itemCondition": "https://schema.org/NewCondition",
-                    "priceValidUntil": "2026-12-31",
+                    "priceValidUntil": new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10),
                     "seller": {
                         "@type": "Organization",
                         "name": "Bojesen & Petersen Biotech ApS",

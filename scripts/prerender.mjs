@@ -321,7 +321,8 @@ const ROUTE_SCHEMAS = {
       'availability': 'https://schema.org/InStock',
       'itemCondition': 'https://schema.org/NewCondition',
       'validFrom': '2026-08-27',
-      'priceValidUntil': '2026-12-31',
+      // Rolling: one year from the build, so the Offer never expires between deploys.
+      'priceValidUntil': new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10),
       'seller': { '@type': 'Organization', 'name': 'Bojesen & Petersen Biotech ApS', 'url': BASE_URL },
     },
     'sku': 'bactivate-1-vial',
