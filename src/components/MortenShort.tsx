@@ -37,7 +37,7 @@ export default function MortenShort({ path }: { path: string }) {
                     <div style={{ minWidth: 0 }}>
                         <p style={{ fontSize: '0.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', color: '#901820', marginBottom: '0.5rem' }}>Video, {s.seconds} seconds</p>
                         <h2 id={`video-${s.id}`} className="text-2xl font-bold mb-3">{s.title}</h2>
-                        <p className="text-gray-700 mb-4">Dr. Morten Rønn Petersen, DVM, PhD, Dipl. ACT, co-developer of bActivate, answers the question in under a minute and a half.</p>
+                        <p className="text-gray-700 mb-4">Dr. Morten Rønn Petersen, DVM, PhD, Dipl. ACT, co-developer of bActivate, answers the question.</p>
                         <h3 className="text-lg font-bold mb-2">Transcript</h3>
                         <blockquote style={{ borderLeft: '3px solid #901820', paddingLeft: '1rem', color: '#333', lineHeight: 1.7, margin: '0 0 1rem' }}>{s.transcript}</blockquote>
                         <a href={`https://www.youtube.com/shorts/${s.id}`} target="_blank" rel="noopener noreferrer" className="text-primary font-bold hover:underline">Watch on YouTube</a>
