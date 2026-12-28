@@ -670,7 +670,7 @@ const PAGE_META = {
   },
   '/blog/mare-absorbed-early-pregnancy-loss-signs-causes': {
     title: 'Mare Absorbed at 30 Days: Signs, Causes, Next Steps',
-    description: 'Vesicle gone on the next scan? How to recognise early embryonic loss in the mare, what causes it, and what the vet should check before she is covered again.',
+    description: 'An absorbed mare lost her pregnancy early: the vesicle seen on one scan is gone on the next. Signs, causes, and what to check before she is covered again.',
   },
   '/blog/mare-not-getting-in-foal-what-to-do': {
     title: 'Mare Not Getting in Foal: What to Do, and in What Order',
@@ -690,7 +690,7 @@ const PAGE_META = {
   },
   '/blog/ultrasound-empty-mare-what-the-vet-sees': {
     title: 'Ultrasound of the Empty Mare: What the Vet Sees',
-    description: 'Ultrasound of an empty mare: what the veterinarian sees in the uterus and ovaries, what fluid means, what the scan cannot show, and the next step.',
+    description: 'An empty mare is a mare that is not in foal. What the vet sees in her uterus and ovaries at the scan, what fluid means, and what the scan cannot show.',
   },
   '/blog/positive-activation-culture-what-happens-next': {
     title: 'Your Mare Is Activation-Positive: What Happens Next',
