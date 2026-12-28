@@ -11,8 +11,8 @@ import LiteYouTube from '@/components/LiteYouTube';
 
 export default function WhenToUse() {
     useEffect(() => {
-        document.title = 'What Is a Barren Mare? Signs, Causes and When to Test';
-        document.querySelector('meta[name="description"]')?.setAttribute('content', 'A barren mare was covered and is not in foal. The signs of a hidden uterine infection, which mares are at risk, and when bActivate is indicated.');
+        document.title = 'What Is a Barren Mare? Meaning, Signs and When to Test';
+        document.querySelector('meta[name="description"]')?.setAttribute('content', 'A barren mare was covered but did not get in foal that season. Why it happens, the signs of a hidden uterine infection, and when to test with bActivate.');
     }, []);
     return (
         <main>
@@ -23,9 +23,9 @@ export default function WhenToUse() {
                         <div>
                             <div>
                                 <div className={styles.eyebrow}>About bActivate</div>
-                                <h1 className={styles.title}>When to Use bActivate for Problem Mares</h1>
+                                <h1 className={styles.title}>What Is a Barren Mare, and When to Use bActivate</h1>
 
-                                <InShort>bActivate is for the mare that stays empty despite normal cycles, a fertile stallion and a clean swab. The strongest signs are two or more failed cycles, uterine fluid on ultrasound, early embryo loss, a previous endometritis, three or more foals, and age 12 or older. In the field series, 83 % of 64 problem mares at Hagyard and 16 of the 18 covered mares at Kildangan became pregnant after activation and treatment; neither series had a placebo group. The whole activation protocol fits inside one oestrus cycle, so the earlier in the season, the better.</InShort>
+                                <InShort>A barren mare is a mare that was covered but did not get in foal that season. bActivate is for the mare that stays empty despite normal cycles, a fertile stallion and a clean swab. The strongest signs are two or more failed cycles, uterine fluid on ultrasound, early embryo loss, a previous endometritis, three or more foals, and age 12 or older. In the field series, 83 % of 64 problem mares at Hagyard and 16 of the 18 covered mares at Kildangan became pregnant after activation and treatment; neither series had a placebo group. The whole activation protocol fits inside one oestrus cycle, so the earlier in the season, the better.</InShort>
 
                                 <div className={styles.introBlock}>
                                     <h2 className={styles.subtitle}>bActivate, a diagnostic aid for the problem mare</h2>

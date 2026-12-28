@@ -615,8 +615,8 @@ const PAGE_META = {
     description: 'A diagnostic culture medium that reactivates dormant Streptococcus zooepidemicus in problem mares, the hidden uterine infection a standard swab often misses.',
   },
   '/when-to-use': {
-    title: 'What Is a Barren Mare? Signs, Causes and When to Test',
-    description: 'A barren mare was covered and is not in foal. The signs of a hidden uterine infection, which mares are at risk, and when bActivate is indicated.',
+    title: 'What Is a Barren Mare? Meaning, Signs and When to Test',
+    description: 'A barren mare was covered but did not get in foal that season. Why it happens, the signs of a hidden uterine infection, and when to test with bActivate.',
   },
   '/how-to-use': {
     title: 'How to Use bActivate | Veterinary Protocol',
@@ -700,23 +700,23 @@ const PAGE_META = {
   },
   '/blog/older-mare-not-getting-in-foal': {
     title: 'When Is a Mare Too Old to Breed? Age, Fertility and Checks',
-    description: 'Age alone rarely stops a mare getting in foal. Why pregnancy rates fall from about ten, what age does to the uterus, and the check an older mare deserves.',
+    description: 'No fixed age limit: one vet reports a mare that conceived at 24 and foaled at 25. Why fertility falls from about ten, and the checks an older mare deserves.',
   },
   '/blog/repeated-early-embryonic-loss-mares': {
     title: 'Repeated Early Embryonic Loss in Mares: Causes and Work-Up',
     description: 'When a mare conceives and loses the pregnancy more than once: the causes in order of likelihood, the test for each, and the one cause the routine swab misses.',
   },
   '/blog/uterine-swab-vs-lavage-vs-biopsy-mare': {
-    title: 'Uterine Swab, Lavage or Biopsy in Mares: What Each Finds',
-    description: 'What a uterine swab collects and how often it misses infection, compared with low-volume lavage and biopsy: when to use which, and what none of them finds.',
+    title: 'Uterine Swab in Mares vs Lavage and Biopsy: What Each Finds',
+    description: 'A uterine swab found 34 % of infected mares, a biopsy 82 % (Nielsen 2005). What each method collects, when to use which, and what none of them finds.',
   },
   '/blog/problem-mare-options': {
     title: 'Problem Mare Not Getting in Foal: The Options, Step by Step',
     description: 'Every option for an empty mare, in the order a vet uses them: scan, swab, cytology, lavage, biopsy, activation culture with bActivate, hormones, surgery.',
   },
   '/blog/streptococcus-zooepidemicus-in-horses': {
-    title: 'Streptococcus zooepidemicus in Horses: Symptoms & Treatment',
-    description: 'Strep zoo is the top bacterial cause of infertility in broodmares: symptoms, how it differs from strangles, treatment, and the dormant form swabs miss.',
+    title: 'Strep Zoo in Horses: Streptococcus zooepidemicus Explained',
+    description: 'Strep zoo is the most common bacterial cause of broodmare infertility. Symptoms, how it differs from strangles, treatment, and the dormant form swabs miss.',
   },
   '/blog/bactivate-antibiotics-a-smarter-approach-to-treating-endometritis-in-mares': {
     title: 'Dormant Bacteria & Antibiotics: The Activate-First Protocol',
@@ -1432,7 +1432,7 @@ async function main() {
         '/when-to-use': {
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          'name': 'What Is a Barren Mare? Signs, Causes and When to Test',
+          'name': 'What Is a Barren Mare? Meaning, Signs and When to Test',
           'description': 'Clinical indicators for bActivate use: mares with repeated failure to conceive, culture-negative swabs combined with unexplained infertility, recurring uterine fluid, early embryo loss, or chronic subclinical endometritis.',
           'url': `${BASE_URL}/when-to-use`,
           'inLanguage': 'en',
